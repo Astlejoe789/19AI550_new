@@ -139,14 +139,11 @@ Check the following
 4. AICharacter assigned a start and goal
 ### Output:
 
-<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/888ae344-4e61-4999-abec-b5abbc245c9d" />
+<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/a09325c8-20e9-4c4c-a45e-05175555dd81" />
 
+<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/76e2c6c1-aa39-4328-be03-980a9ff2e373" />
 
-<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/591161be-449f-4210-b0b8-0f5059bdb502" />
-
-
-<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/c90299b6-3d6a-4259-8092-ffeb0279ed85" />
-
+<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/86adc578-72c5-44fe-a888-27bdc3bc947e" />
 
 
 
