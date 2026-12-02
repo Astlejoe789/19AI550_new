@@ -138,14 +138,14 @@ Check the following
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
 ### Output:
-<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/27b145fc-5439-4bad-b8a8-11da6f995661" />
-<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/18dffc50-f1fc-4801-a62e-40a79f526b33" />
-<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/e30b16b5-71b7-496c-b21d-145fe1c1fcfc" />
+
+<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/888ae344-4e61-4999-abec-b5abbc245c9d" />
 
 
+<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/591161be-449f-4210-b0b8-0f5059bdb502" />
 
 
-
+<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/c90299b6-3d6a-4259-8092-ffeb0279ed85" />
 
 
 
