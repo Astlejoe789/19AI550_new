@@ -1,6 +1,7 @@
 # Ex.No: 8  Implementation of Path finding using A* algorithm
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE:  19//11/2026                                                                          
+### REGISTER NUMBER : 212224240019
+### Name : Astle Joe A S
 ### AIM: 
 To write a program to create graph using waypoints and use A* algorithm to find path between source and destination.
 ### Algorithm:
@@ -137,6 +138,9 @@ Check the following
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
 ### Output:
+<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/27b145fc-5439-4bad-b8a8-11da6f995661" />
+<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/18dffc50-f1fc-4801-a62e-40a79f526b33" />
+<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/e30b16b5-71b7-496c-b21d-145fe1c1fcfc" />
 
 
 
