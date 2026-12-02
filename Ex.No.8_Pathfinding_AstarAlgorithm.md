@@ -1,5 +1,5 @@
 # Ex.No: 8  Implementation of Path finding using A* algorithm
-### DATE:  19//11/2026                                                                          
+### DATE:  23/11/2026                                                                          
 ### REGISTER NUMBER : 212224240019
 ### Name : Astle Joe A S
 ### AIM: 
@@ -132,6 +132,7 @@ public class AICharacter : MonoBehaviour {
         }
     }
 }
+```
 Check the following
 1. Waypoints placed in scene
 2. Neighbors set manually via Inspector
@@ -139,12 +140,11 @@ Check the following
 4. AICharacter assigned a start and goal
 ### Output:
 
-<img width="1490" height="862" alt="714500824-0d811fff-132f-44db-814e-16b88281486e" src="https://github.com/user-attachments/assets/a09325c8-20e9-4c4c-a45e-05175555dd81" />
+<img width="1165" height="672" alt="image" src="https://github.com/user-attachments/assets/c434285d-c4ab-4a7c-ac12-8cf9885c4ded" />
 
-<img width="1533" height="862" alt="714501009-6cd81bd3-673d-4c9b-a700-d38d5eee9306" src="https://github.com/user-attachments/assets/76e2c6c1-aa39-4328-be03-980a9ff2e373" />
+<img width="1185" height="668" alt="image" src="https://github.com/user-attachments/assets/571f980f-a215-4316-bfe6-c06fc43c3428" />
 
-<img width="1512" height="862" alt="714502108-d8459793-2e70-41e9-b3aa-a058bc770f69" src="https://github.com/user-attachments/assets/86adc578-72c5-44fe-a888-27bdc3bc947e" />
-
+<img width="1182" height="668" alt="image" src="https://github.com/user-attachments/assets/5752a83d-edc3-4026-90e0-df5f15156d52" />
 
 
 ### Result:
